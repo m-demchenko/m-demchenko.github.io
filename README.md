@@ -1,23 +1,46 @@
-# Maksym Demchenko | QA Engineering Portfolio
+Maksym Demchenko | QA Engineering Portfolio
+Personal professional portfolio of a QA Engineer with 8 years of commercial experience in software quality assurance, combining manual testing expertise with test automation and AI-assisted QA engineering.
 
-Static English-language portfolio with responsive dark design and approved PDF resume. No frontend build or runtime dependencies.
+Website: m-demchenko.github.io
+Overview
+- Professional experience and core QA competencies
+- Technical toolkit and engineering practices
+- Playwright and TypeScript automation portfolio
+- AI-assisted QA workflows, custom agents and skills
+- Education and language proficiency
+- Downloadable PDF resume and professional contact links
+Technology Stack
+- HTML5 and CSS3
+- Responsive, dark-themed design
+- Git and GitHub
+- GitHub Pages for static hosting
+No build step, package installation, or frontend runtime dependencies are required.
+Project Structure
+.
+├── assets/
+│   ├── favicon.svg
+│   └── Maksym_Demchenko_QA_Resume.pdf
+├── .nojekyll
+├── index.html
+└── README.md
+Local Preview
+Open index.html directly in a web browser. Keep the assets/ directory alongside it to ensure the favicon and PDF resume remain accessible.
+Deployment
+The site is designed for GitHub Pages using the main branch and repository root.
 
-## Preview
-Open `index.html` with the `assets/` folder beside it, or run `npm run serve` and visit http://127.0.0.1:4173.
-
-## Tests
-```sh
-npm install
-npx playwright install
-npm test
-```
-The tests check identity, navigation, anchors, PDF download, contact and project URL destinations, viewport overflow and keyboard navigation. Configured for desktop Chromium/Firefox/WebKit and mobile Chromium/WebKit. External availability is not asserted. GitHub Actions runs tests on PRs and pushes to main. Commit the generated `package-lock.json` after installation and switch CI to `npm ci`.
-
-## Publish
-Create a public repository named `m-demchenko.github.io` under GitHub account `m-demchenko`, or use the existing one. Copy all files from this folder to the repository root, including the hidden files and folders. Commit through a feature branch and merge a pull request into main. In GitHub Settings → Pages → Build and deployment choose Deploy from a branch, main, / (root), Save. Expected address: https://m-demchenko.github.io/. This package does not deploy itself. CI tests and the Pages branch deployment are separate.
-
-## Maintenance
-Edit `index.html` to update content or styles. Replace the PDF in `assets/` to update the resume. Review public contact details before publishing. No static test counts or unverified CI metrics are included. MCP integration readiness is described without claiming live Jira connectivity.
-
-## Validation of this delivery
-Chromium DOM checks using Playwright passed at 1440, 768, 390 and 320 px widths (HTML loaded via `set_content` due to browser navigation restrictions in the authoring environment). Navigation anchors, keyboard skip link, contact URL values, overflow and absence of console/page errors were checked. The Node server returned the PDF with the correct MIME type and identical file bytes. Browser-initiated PDF download, the TypeScript suite itself, Firefox/WebKit execution and external link availability still need to be verified locally or in CI. The npm dependency cache was unavailable, so no lockfile is included yet.
+To configure hosting, open Settings → Pages → Build and deployment and select:
+- Source: Deploy from a branch
+- Branch: main
+- Folder: / (root)
+Save the settings. Once deployment succeeds, the site is available at m-demchenko.github.io. Subsequent changes merged into main trigger a new Pages deployment.
+Maintenance
+- Edit index.html to update portfolio content or styles.
+- Replace assets/Maksym_Demchenko_QA_Resume.pdf to update the downloadable resume.
+- Verify navigation, contact links, PDF access and responsive layouts after changes.
+Related Engineering Project
+Automation Exercise — a dedicated Playwright and TypeScript test automation framework demonstrating UI and REST API testing, reusable architecture, CI integration, reporting, and AI-assisted QA practices.
+Contact
+- LinkedIn
+- GitHub
+- Telegram
+- Email: mssdmchls@gmail.com
